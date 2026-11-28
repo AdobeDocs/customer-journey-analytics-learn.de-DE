@@ -28,5 +28,5 @@ ht-degree: 0%
 Erfahren Sie, wie Sie Daten in Ihrer Customer Journey Analytics-Implementierung als Produkt behandeln und sich dabei auf Datenpipelines, Aktivierung und nachgelagerte Anwendungsfälle konzentrieren.
 
 <!-- 62_S113_3442460_59_data-as-a-product-planning-your-cja-implementation -->
->[!VIDEO](https://video.tv.adobe.com/v/3458332/?learn=on&enablevpops=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508763/?captions=ger&learn=on&enablevpops=true)
 
